@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Haaris Ahamed 👋
 
-<!--
-**haarisahamed-hue/haarisahamed-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd year B.Tech ECE (Data Science) student at SRM University (2024-2028), CGPA 8.92.
+I'm interested in **embedded systems and VLSI**.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** C, C++, Python, SQL, MATLAB
+- **Hardware:** Sensors and electronic components
+- **AI:** YOLOv8
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Search and Rescue Vehicle](https://github.com/haarisahamed-hue/search-and-rescue-vehicle): Arduino-based rescue car 
+- Sensor-Based Sign Language Translator
+- Smart Energy Monitoring and Analytics Dashboard
+- Traffix AI: YOLOv8 traffic and emergency vehicle detection
+
+## Experience
+- Machine Learning Intern, InternPe (Dec 2025 - Feb 2026)
+- Intern, Beau Roi (Dec 2025 - Apr 2026)
+
+## Contact
+Linkedin - https://www.linkedin.com/in/haaris-ahamed-540408324?utm_source=share_via&utm_content=profile&utm_medium=member_android
